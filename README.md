@@ -17,7 +17,7 @@
 
 
  ### ファームウェアの書き込み
-   [USB出力9軸IMUセンサモジュールV3](https://www.rt-shop.jp/index.php?main_page=product_info&products_id=4247)と[USB-CANFDインタフェース](https://btoshop.jp/products/wa00013?srsltid=AfmBOooY02QRYLmUcxocVz3foPxRkKsoYWfWiYbLFpCIFLpd5vDMbJIA)はファームウェアの書き込みが必要です。[「firmware.md」](./firmware.md)を参照し、書き込み後、機体へ組み込んでください。
+   [USB出力9軸IMUセンサモジュールV3](https://www.rt-shop.jp/index.php?main_page=product_info&products_id=4247)とMujina-BoardのUSB-CANはファームウェアの書き込みが必要です。[「firmware.md」](./firmware.md)を参照し、書き込み後、機体へ組み込んでください。
    
 ![](./Media/imu.jpg)
 ![](./Media/usb_can.jpeg)
