@@ -5,12 +5,14 @@
  データは[option](./option)ディレクトリに入っていますので、3Dプリンターで印刷してご使用ください。
  - 印刷用データ：[Rock5B_Mount.stl](./option/Rock5B_Mount.stl)
  - 形状を変更する場合：[Rock5B_Mount.stp](./option/Rock5B_Mount.stp)
+ - 推奨素材：ABS（Rock5Bの発熱を考慮）
+ - 充填率：20％以上
 
 
 1. 「ROCK5B_Mount」を「FrameBodyInner」へM3x8にて4か所取り付ける。
 ![](./Media/rock_build01.png)
 
-1. Rock5Bをマウントする。（ピンソケットが出る方が機体前方へ向きます）
+1. Rock5Bをマウントする。（USBなどのコネクタ側が機体の左側を向くようにします）
 
 2. 「FBP-2608」にて4か所ねじ止めし固定する。
 ![](./Media/rock_build02.png)

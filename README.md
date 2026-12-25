@@ -1,4 +1,6 @@
+# RT-Mujina
 
+四脚ロボット「Mujina」ベータモデルのハードウェア資料です。3Dデータは [RT-Mujina.stp](./RT-Mujina.stp) をご覧ください。
 
 ## 完成写真
 ![](./Media/Mujina_model01.png)
@@ -38,7 +40,7 @@
   Mujinaへの組み込みは[lattepanda.md](./lattepanda.md)を参照してください。
 
  ### Rock5B の準備
- [「Rock5B」](https://radxa.com/products/rock5/5b/)を使用する場合。組み立てる前に[Mujina_ros](https://github.com/rt-net/mujina_ros/tree/dev/low_power_PC)のREADMEを参照しPCのセットアップを行ってください。
+ [「Rock5B」](https://radxa.com/products/rock5/5b/)を使用する場合は、組み立てる前に[Mujina_ros](https://github.com/rt-net/mujina_ros/tree/dev/low_power_PC)のREADMEを参照しPCのセットアップを行ってください。
 
   Mujinaへの組み込みは[rock5b.md](./rock5b.md)を参照してください。
 

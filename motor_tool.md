@@ -5,7 +5,7 @@
   1. RobStrideのリポジトリから[ダウンロード](https://github.com/RobStride/MotorStudio/releases/tag/v1.0.2)
    ![](./Media/motor_tool01.PNG)
 
-  2. ZIPファイル解凍して中の「motor_tool.exe」実行する。
+  2. ZIPファイルを解凍して中の「motor_tool.exe」を実行する。
    
   3. 初回起動時にWindowsの警告が出る。
   
@@ -46,7 +46,7 @@
 2. 「Open Serial Port」をクリックして電源につないだケーブルを一度抜き挿しするとCANのIDが表示される。
 ![](./Media/motor_tool09.PNG)
 
-1. 「RefreshPara Table」をクリックするパラメーターの一覧が表示される。
+1. 「RefreshPara Table」をクリックするとパラメーターの一覧が表示される。
 ![](./Media/motor_tool10.PNG)
 
 
@@ -54,7 +54,7 @@
   
 
 
-1. 左の操作パネル「Motor Configration」の「Set ID」横の数字をクリックし書き込みたい数字を入力する。
+1. 左の操作パネル「Motor Configuration」の「Set ID」横の数字をクリックし書き込みたい数字を入力する。
 2. 「Set ID」をクリック
 3. 「RefreshPara Table」をクリックするとテーブルが更新されてIDの変更が確認できる。
 ![](./Media/motor_tool11.PNG)
@@ -68,5 +68,5 @@
 
 1. 操作パネル左の「OAT」からはじめに「erase」をクリックする。
 1. 「open file」をクリックし、先ほどダウンロードしたbinファイルを選択して開く
-1. 「start update」をクリックするとアップデートが開始する。緑のゲージが100％まで到達するとアップデート完了する。
+1. 「start update」をクリックするとアップデートが開始する。緑のゲージが100％まで到達するとアップデートが完了する。
 ![](./Media/motor_tool13.PNG)
